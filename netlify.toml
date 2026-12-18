@@ -1,18 +1,11 @@
 [build]
-  # "." when netlify.toml sits inside the extracted release folder with index.html
-  # Change to the subfolder name if the release files live in a subdirectory
-  publish = "."
+  publish = "web/build/link"
 
 [[headers]]
   for = "/*"
   [headers.values]
     Cross-Origin-Opener-Policy = "same-origin"
     Cross-Origin-Embedder-Policy = "require-corp"
-
-[[headers]]
-  for = "/*.wasm"
-  [headers.values]
-    Content-Type = "application/wasm"
 
 [[headers]]
   for = "/**/*.wasm"
